@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_obsidian">#161618</color>
+
+    <color name="key_slate">#282830</color>
+    <color name="key_scientific">#1E1E24</color>
+
+    <color name="accent_amber">#00F5A0</color>
+
+    <color name="accent_teal">#5CE6A6</color>
+
+    <color name="text_muted">#71717A</color>
+    <color name="text_light">#A1A1AA</color>
+</resources>
